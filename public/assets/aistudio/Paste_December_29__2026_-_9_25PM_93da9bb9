@@ -1,0 +1,1012 @@
+
+PROJECT: THE ABYSSAL SOUL
+WORLD CONSTRUCTION: CURSED SWAMP
+TASK: BUILD THE COMPLETE CURSED SWAMP DISTRICT
+
+You are working on an existing 3D browser-based action-adventure
+game called THE ABYSSAL SOUL.
+
+Your task is to construct the Cursed Swamp district inside the
+existing game project.
+
+This is a real world-construction task, not a concept proposal,
+not a static scene, not a prototype map and not a collection of
+decorative assets.
+
+Build an interconnected, explorable, playable district with
+actual architecture, traversal routes, parkour, moving hazards,
+enemy encounters, water, environmental atmosphere and future
+puzzle spaces.
+
+The game is designed for exactly THREE HUMAN CO-OP PLAYERS.
+
+Do not introduce solo mode or AI-controlled replacement heroes.
+
+==================================================
+PART 1 — INSPECT THE EXISTING PROJECT FIRST
+==================================================
+
+Before modifying anything:
+
+1. Inspect the existing project structure and identify the
+   current rendering engine, scene system, world loading,
+   physics, collision, lighting, water, audio, camera,
+   player movement, combat, enemy systems and mobile controls.
+
+2. Inspect existing world construction tools and determine
+   how new districts are registered and connected.
+
+3. Identify reusable systems and assets.
+
+4. Preserve existing working gameplay systems.
+
+5. Do not rewrite the application from scratch.
+
+6. Do not damage or replace the completed Abandoned Village
+   or other existing districts.
+
+7. Do not remove existing player controls, multiplayer,
+   physics, combat, camera, audio or HUD functionality.
+
+8. If a required system is missing, implement the smallest
+   compatible addition necessary.
+
+9. Do not claim a feature works unless it has actually been
+   implemented and tested.
+
+Construct Cursed Swamp as a new district using the existing
+project architecture.
+
+==================================================
+PART 2 — THE CORE WORLD CONCEPT
+==================================================
+
+Cursed Swamp is an enormous underground civilisation that
+was abandoned long ago and gradually consumed by water,
+decay, roots, vegetation and supernatural corruption.
+
+The entire district must be ENCLOSED.
+
+There is NO outdoor sky.
+
+There is NO normal open-air swamp.
+
+There is NO visible natural daytime sky.
+
+Even the areas that resemble forests, plains or open
+landscapes must exist inside enormous underground chambers
+with distant ceilings, rock formations and enclosed walls.
+
+The environment should communicate that this civilisation
+was once enormous, wealthy, inhabited and architecturally
+advanced.
+
+It should now feel forgotten, dangerous, mysterious,
+beautiful and deeply unsettling.
+
+The player must feel small compared with the scale of
+the underground structures.
+
+Think of a combination of:
+
+- Prince of Persia-style interconnected architecture.
+- Ancient underground civilisations.
+- Dark fantasy ruins.
+- Enormous flooded chambers.
+- Abandoned settlements.
+- Overgrown temples and fortresses.
+- Vertical underground forests.
+- Dangerous ancient machinery.
+- Cinematic environmental storytelling.
+
+Do not directly copy copyrighted game levels or assets.
+Create original architecture and original environments.
+
+==================================================
+PART 3 — VISUAL THEME AND ATMOSPHERE
+==================================================
+
+The visual identity must be dark fantasy.
+
+Use a carefully controlled palette:
+
+- Deep swamp green.
+- Dark emerald.
+- Blackened stone.
+- Muted teal.
+- Wet grey stone.
+- Ancient bronze.
+- Faded gold.
+- Occasional dim cyan.
+- Very limited crimson accents where corruption appears.
+
+Lighting should be atmospheric rather than uniformly bright.
+
+Create:
+
+- Deep shadows.
+- Volumetric underground fog.
+- Distant silhouettes.
+- Reflections on flooded floors.
+- Greenish light filtering through cracks.
+- Faint light from ancient structures.
+- Glowing fungus and strange vegetation.
+- Water reflections on ceilings and walls.
+- Mist floating just above water.
+- Dark corners that conceal environmental threats.
+
+Avoid making everything completely black.
+
+Players must still be able to understand the architecture,
+read traversal surfaces and recognise incoming threats.
+
+LIGHTING CONTRAST IS IMPORTANT.
+
+Some chambers should be almost completely dark, while
+others should reveal enormous architectural spaces through
+carefully placed environmental lighting.
+
+==================================================
+PART 4 — UNDERGROUND ENVIRONMENT DETAILS
+==================================================
+
+Build a believable underground ecosystem.
+
+Include:
+
+A. WATER
+
+- Flooded streets.
+- Deep pools.
+- Underground rivers.
+- Waterfalls descending through enormous shafts.
+- Water flowing through ancient channels.
+- Submerged buildings.
+- Partially flooded interiors.
+- Water-filled courtyards.
+- Broken bridges above deep water.
+- Water flowing beneath elevated walkways.
+
+Water must have actual geometry, collision and gameplay
+interaction where appropriate.
+
+Do not use flat decorative blue surfaces everywhere.
+
+B. VEGETATION
+
+- Enormous roots growing through walls.
+- Trees growing inside colossal underground chambers.
+- Hanging vines.
+- Moss-covered buildings.
+- Dense fungus.
+- Strange underground flowers.
+- Roots wrapping around towers.
+- Fallen branches across pathways.
+- Vegetation invading abandoned homes.
+- Large trees whose canopies approach the underground ceiling.
+
+Leaves must occasionally fall through the underground air.
+
+Leaves should drift from branches, rotate, fall through
+shafts, collect near water and move gently in environmental
+air currents.
+
+This must make sense inside the enclosed environment.
+
+Do not show leaves falling from an invisible outdoor sky.
+
+C. ROCK AND ARCHITECTURE
+
+- Massive cavern walls.
+- Enormous vaulted ceilings.
+- Ancient pillars.
+- Collapsed roofs.
+- Broken statues.
+- Underground towers.
+- Hanging bridges.
+- Deep vertical shafts.
+- Stone balconies.
+- Narrow alleys.
+- Ancient drainage systems.
+- Hidden passages.
+- Forgotten staircases.
+
+The environment must have convincing scale and depth.
+
+==================================================
+PART 5 — ARCHITECTURAL CIVILISATION
+==================================================
+
+Cursed Swamp was once a functioning civilisation.
+
+Do not construct only caves and natural terrain.
+
+Create an interconnected architectural environment
+containing:
+
+- Residential buildings.
+- Small houses.
+- Multi-storey buildings.
+- Markets.
+- Temples.
+- Fortifications.
+- Guard stations.
+- Storage buildings.
+- Ancient workshops.
+- Water-control structures.
+- Public gathering areas.
+- Ruined administrative buildings.
+- Underground streets.
+- Towers and elevated structures.
+- Abandoned religious structures.
+- Defensive walls and gates.
+
+Buildings must have believable purposes and layouts.
+
+Some buildings should be enterable.
+
+Some should have multiple floors.
+
+Some should connect to other buildings through balconies,
+bridges, windows, rooftops or hidden passages.
+
+Create narrow streets and enclosed passages.
+
+Do not leave large empty spaces without a deliberate
+environmental, narrative or gameplay purpose.
+
+Use architecture to create natural traversal opportunities.
+
+==================================================
+PART 6 — THE EIGHT SUB-DISTRICTS
+==================================================
+
+Construct Cursed Swamp as one connected district containing
+eight major sub-districts.
+
+STAGE I:
+
+1. THE DROWNED APPROACH
+
+The entrance to the underground civilisation.
+
+Create an enormous enclosed entrance chamber with:
+- Ancient gates.
+- Flooded approach routes.
+- Broken statues.
+- Waterfalls.
+- Collapsed bridges.
+- Vertical stone structures.
+- Dangerous entry parkour.
+- Distant views into the underground city.
+
+The player should immediately understand the enormous scale
+of the place.
+
+2. THE SUNKEN SETTLEMENT
+
+The residential and commercial remains of the civilisation.
+
+Create:
+- Narrow interconnected streets.
+- Houses with interiors.
+- Markets.
+- Multi-storey structures.
+- Flooded courtyards.
+- Rooftop traversal.
+- Broken balconies.
+- Hidden interior passages.
+- Elevated bridges connecting buildings.
+
+The settlement must feel like a real abandoned city.
+
+3. THE HOLLOWWOOD
+
+An enormous underground forest growing through the ruins.
+
+It must remain fully enclosed.
+
+Create:
+- Huge trees.
+- Dense roots.
+- Elevated branches.
+- Hanging vines.
+- Overgrown towers.
+- Root-covered buildings.
+- Vertical climbing routes.
+- Fallen leaves.
+- Underground mist.
+- Dangerous elevated traversal.
+
+This should not resemble an ordinary outdoor forest.
+
+STAGE II:
+
+4. THE ROTTING CITADEL
+
+A large ancient fortress within the underground city.
+
+Create:
+- Defensive walls.
+- Towers.
+- Guard stations.
+- Courtyards.
+- Interior halls.
+- Broken staircases.
+- Wall-running surfaces.
+- Battlements.
+- Vertical shafts.
+- Fortified passages.
+- Ancient mechanisms.
+
+The citadel must have strong architectural identity.
+
+5. THE FLOODED DEPTHS
+
+A massive lower civilisation buried beneath water.
+
+Create:
+- Submerged chambers.
+- Underground rivers.
+- Deep water channels.
+- Flooded buildings.
+- Waterfalls.
+- Partially submerged towers.
+- Underwater passages where supported.
+- Elevated escape routes.
+- Narrow platforms above deep water.
+
+The vertical relationship between the upper and lower
+district must be clearly visible.
+
+6. THE VEILED SANCTUARY
+
+An ancient religious and ceremonial complex.
+
+Create:
+- Giant halls.
+- Monumental statues.
+- Enclosed ceremonial chambers.
+- Ancient pillars.
+- Suspended platforms.
+- Large mechanism-friendly rooms.
+- Hidden corridors.
+- Elevated walkways.
+- Distinctive environmental storytelling.
+
+This area should feel mysterious and important.
+
+STAGE III:
+
+7. THE BLIGHTED EXPANSE
+
+A colossal enclosed chamber where corruption has consumed
+the underground ecosystem.
+
+It should look much larger than an ordinary room.
+
+Create:
+- Giant roots.
+- Corrupted vegetation.
+- Broken towers.
+- Deep ravines.
+- Suspended walkways.
+- Collapsed architecture.
+- Dangerous vertical traversal.
+- Thick underground fog.
+- Strange environmental light.
+
+There must still be a visible enclosing cavern structure.
+
+8. THE BLACKROOT PASSAGE
+
+A dangerous connecting area leading out of Cursed Swamp.
+
+Create:
+- Narrow underground passages.
+- Enormous root formations.
+- Collapsing structures.
+- Deep vertical drops.
+- Ancient stone tunnels.
+- Difficult parkour.
+- Dangerous enemy encounters.
+- A memorable transition toward the next district.
+
+Do not create an arbitrary teleport or disconnected exit.
+
+==================================================
+PART 7 — PARKOUR IS A PRIMARY WORLD SYSTEM
+==================================================
+
+Parkour must be designed into the architecture itself.
+
+Do not simply scatter platforms throughout the environment.
+
+Use the principles of Prince of Persia-style traversal
+combined with original 3D environmental movement.
+
+Implement and use the existing compatible movement systems
+for:
+
+- Ledge grabbing.
+- Hanging and shimmying.
+- Pulling up.
+- Horizontal wall-running.
+- Short-burst vertical wall-running.
+- Wall jumping.
+- Wall-to-wall climbing.
+- Handhold and crack climbing.
+- Corner traversal.
+- Pole swinging.
+- Rope and chain swinging.
+- Vertical rope climbing.
+- Beam balancing.
+- Hanging beneath beams.
+- Pillar-to-pillar jumps.
+- Vaulting.
+- Sliding.
+- Rolling.
+- Crouching.
+- Crawling through narrow spaces.
+- Long jumps.
+- Climbing natural roots and authored surfaces.
+
+Do not implement fake movement using animations alone.
+
+Traversal must have real collision, movement validation,
+appropriate contact points and working player controls.
+
+PARKOUR ROUTE DESIGN:
+
+Every major route must be deliberately planned.
+
+For each route determine:
+
+1. Starting location.
+2. Destination.
+3. Height difference.
+4. Required traversal mechanics.
+5. Obstacles.
+6. Intended player movement.
+7. Safe landing points.
+8. Failure consequences.
+9. Alternative approaches.
+10. Checkpoint or recovery location.
+
+Create routes through:
+
+- Buildings.
+- Narrow streets.
+- Rooftops.
+- Towers.
+- Walls.
+- Trees.
+- Roots.
+- Pillars.
+- Bridges.
+- Interior chambers.
+- Vertical shafts.
+
+The player should frequently have to stop, observe and
+understand the environment before deciding where to go.
+
+Avoid obvious glowing arrows everywhere.
+
+Use visual storytelling to communicate climbable surfaces,
+handholds, ledges, beams and possible traversal paths.
+
+Create alternative routes where appropriate:
+
+ROUTE A:
+A shorter, faster and technically demanding route.
+
+ROUTE B:
+A longer route requiring observation, timing and
+environmental navigation.
+
+Neither route should be a meaningless easy bypass.
+
+Make parkour challenging but physically possible.
+
+==================================================
+PART 8 — PERMANENT DEADLY HAZARD STANDARD
+==================================================
+
+Every major parkour region must contain functional hazards.
+
+Do not concentrate all hazards in one room.
+
+Distribute them throughout the entire district.
+
+Use varied combinations of:
+
+- Track-moving grinders.
+- Fast swinging cutters.
+- Moving crushers.
+- Rotating blades that physically travel through space.
+- Retracting spikes.
+- Rolling logs or stone objects.
+- Pendulum mechanisms.
+- Collapsing platforms.
+- Moving platforms.
+- Timed gates.
+- Falling debris.
+- Dangerous water channels.
+- Crushing walls.
+- Vertical blade mechanisms.
+
+IMPORTANT:
+
+Existing spinning hazards that only rotate in place are
+not sufficient.
+
+Create actual physical movement through the environment.
+
+Examples:
+
+- A grinder travels rapidly along a rail and reverses.
+- A cutter swings across a corridor at different heights.
+- A crusher moves between two positions.
+- A blade mechanism patrols between platforms.
+- A platform moves while another hazard crosses its route.
+
+Hazards must have:
+
+- Real collision.
+- Real damage.
+- Real movement.
+- Deterministic or controlled timing.
+- Readable warning signals.
+- Valid dodge or traversal opportunities.
+
+Use swept collision or another reliable method to avoid
+fast-moving hazards passing through players without detection.
+
+DENSITY:
+
+The district should contain frequent danger.
+
+Use varied spacing and combinations.
+
+Do not create long empty parkour sections without a
+deliberate reason.
+
+However, do not make every obstacle unavoidable.
+
+A skilled player must be able to understand timing,
+jump, dodge, climb, take cover or choose another route.
+
+Hazard difficulty should increase through the district.
+
+==================================================
+PART 9 — FUTURE PUZZLE WORLD ARCHITECTURE
+==================================================
+
+PUZZLES ARE AN ESSENTIAL PART OF THE ABYSSAL SOUL.
+
+However, do not implement the actual puzzle mechanics yet.
+
+We are constructing the world first.
+
+The architecture must deliberately reserve space for
+future puzzles.
+
+Do not treat puzzle spaces as ordinary empty rooms.
+
+Create meaningful locations suitable for future
+environmental puzzle design.
+
+Include:
+
+- Large ancient mechanism chambers.
+- Multi-level puzzle rooms.
+- Statue halls.
+- Water-control chambers.
+- Floodgate structures.
+- Rotating-platform-friendly architecture.
+- Suspended bridge chambers.
+- Pillar and platform arrangements.
+- Rooms with multiple entrances and exits.
+- Observation balconies.
+- Hidden clue locations.
+- Ancient inscriptions and visual clues.
+- Areas with room for three-player coordination.
+
+Create dedicated exploration routes that lead players
+away from the main path toward future puzzle locations.
+
+Use the Prince of Persia approach to exploration:
+
+The player follows the main route, notices something
+interesting, discovers an alternative passage, explores
+a hidden architectural space and eventually reaches a
+puzzle chamber or secret area.
+
+Include three kinds of routes:
+
+A. Main progression routes.
+B. Optional puzzle-exploration routes.
+C. Secret and reward exploration routes.
+
+Some routes should reconnect to the main route through
+shortcuts.
+
+Some should lead to optional chambers.
+
+Some should lead to locations reserved for future
+legendary puzzles.
+
+Do not implement placeholder buttons, fake interactions,
+unfinished puzzle mechanics or random puzzle objects.
+
+Build the architecture and preserve clear locations
+for later implementation.
+
+Future puzzles must support exactly three human players
+where appropriate.
+
+==================================================
+PART 10 — ENEMIES AND COMBAT
+==================================================
+
+The world must not feel empty or harmless.
+
+Populate the district with temporary functional enemy
+prototypes.
+
+We have not finalized enemy designs yet.
+
+Use temporary original enemy models that can later be
+replaced without rebuilding their AI and combat systems.
+
+Place enemies throughout:
+
+- Streets.
+- Houses.
+- Markets.
+- Forest routes.
+- Elevated walkways.
+- Fortress corridors.
+- Flooded chambers.
+- Temples.
+- Hidden passages.
+- Major combat spaces.
+
+Create different encounter situations:
+
+- Patrol groups.
+- Ambushes.
+- Enemies emerging from water.
+- Enemies guarding important routes.
+- Enemies occupying elevated positions.
+- Groups attacking from different directions.
+- Enemies encountered during parkour.
+- Elite encounters.
+- Environmental combat encounters.
+
+FUNCTIONAL ENEMY REQUIREMENTS:
+
+Every prototype must support:
+
+- Actual movement.
+- Navigation.
+- Detection.
+- Pursuit.
+- Attacks.
+- Health.
+- Damage.
+- Hit reactions.
+- Death.
+- Appropriate collision.
+
+Do not place static decorative enemy models and call
+them functional enemies.
+
+COMBAT DIFFICULTY:
+
+Cursed Swamp must be dangerous.
+
+Increase enemy damage substantially compared with
+weak introductory encounters.
+
+Enemies should punish careless combat.
+
+Include dangerous heavy attacks, aggressive pressure,
+coordinated group encounters and attacks that force
+players to reposition.
+
+However:
+
+- Attacks must be readable.
+- Players must have a chance to dodge.
+- Damage must be correctly registered.
+- Enemies must not attack through walls.
+- Encounters must be difficult but fair.
+- Multiplayer combat must be tested with three players.
+
+Do not create final enemy identities or final boss designs
+yet.
+
+==================================================
+PART 11 — BOSS AND ELITE ENCOUNTER LOCATIONS
+==================================================
+
+Reserve suitable locations for future major bosses.
+
+Do not invent final boss designs.
+
+Create architectural spaces that could support:
+
+- Large boss arenas.
+- Multi-level combat arenas.
+- Parkour-integrated boss encounters.
+- Elite enemy chambers.
+- Dramatic entrances.
+- Co-op regrouping spaces.
+- Checkpoints before major encounters.
+
+Boss locations must feel architecturally significant.
+
+Do not make them ordinary empty circular rooms.
+
+==================================================
+PART 12 — SOUND AND ENVIRONMENTAL STORYTELLING
+==================================================
+
+The district must feel alive even when enemies are absent.
+
+Where supported, add:
+
+- Underground water echoes.
+- Distant waterfalls.
+- Dripping water.
+- Wind-like movement through cavern openings.
+- Leaves rustling.
+- Branches creaking.
+- Distant mechanical sounds.
+- Unsettling creature noises.
+- Echoes from empty buildings.
+- Occasional distant movement in the fog.
+
+Use spatial audio where supported.
+
+Add environmental storytelling through:
+
+- Abandoned belongings.
+- Damaged buildings.
+- Forgotten market stalls.
+- Broken statues.
+- Ancient markings.
+- Collapsed bridges.
+- Old defensive positions.
+- Flooded rooms.
+- Signs of previous inhabitants.
+
+Do not reveal major story spoilers through obvious exposition.
+
+==================================================
+PART 13 — WORLD CONNECTION AND NAVIGATION
+==================================================
+
+All eight sub-districts must form one coherent geographical
+environment.
+
+Avoid eight separate disconnected test maps.
+
+Create logical connections between areas.
+
+The player should understand where they are through
+landmarks, architecture, lighting and environmental
+changes.
+
+Use:
+
+- Main progression routes.
+- Optional exploration branches.
+- Hidden passages.
+- Shortcuts.
+- Vertical connections.
+- Bridges.
+- Tunnels.
+- Water channels.
+- Building interiors.
+
+The world should feel large, interconnected and
+purposefully designed.
+
+==================================================
+PART 14 — THREE-PLAYER CO-OP REQUIREMENTS
+==================================================
+
+Exactly three human players must be supported.
+
+Build traversal and encounter spaces with co-op in mind.
+
+Consider:
+
+- Safe waiting locations.
+- Enough standing space for three players.
+- Multiplayer collision.
+- Moving hazard synchronization.
+- Enemy targeting.
+- Shared encounter spaces.
+- Recovery after a player falls.
+- Checkpoint consistency.
+- Performance on mobile devices.
+
+Do not allow one player to permanently block a narrow
+route for the other two.
+
+Do not add AI replacement players.
+
+Do not implement actual future puzzle mechanics yet,
+but reserve spaces that can support three-player
+coordination later.
+
+==================================================
+PART 15 — MOBILE PERFORMANCE AND PLAYABILITY
+==================================================
+
+The game is browser-based and must remain suitable for
+Android mobile and tablet devices.
+
+Use appropriate:
+
+- Level of detail.
+- Instancing where useful.
+- Occlusion and visibility management.
+- Texture optimization.
+- Efficient lighting.
+- Efficient water rendering.
+- Particle limits.
+- Collision optimization.
+- Enemy update management.
+
+The district should look visually impressive without
+unnecessarily overwhelming mobile hardware.
+
+Preserve existing mobile controls and camera behavior.
+
+Do not remove gameplay functionality to achieve visual
+performance.
+
+==================================================
+PART 16 — CONSTRUCTION WORKFLOW
+==================================================
+
+Build the district in three integrated construction
+stages.
+
+STAGE I:
+The Drowned Approach
+The Sunken Settlement
+The Hollowwood
+
+STAGE II:
+The Rotting Citadel
+The Flooded Depths
+The Veiled Sanctuary
+
+STAGE III:
+The Blighted Expanse
+The Blackroot Passage
+
+These are construction stages of ONE district.
+
+Do not create three unrelated maps.
+
+Establish the complete geographical plan and connections
+before constructing individual areas.
+
+Construct substantial playable world content in each
+stage.
+
+Do not stop after creating a small visual demonstration.
+
+Do not call the district complete merely because the
+terrain and buildings have been generated.
+
+==================================================
+PART 17 — QUALITY CONTROL AND TESTING
+==================================================
+
+After construction, inspect and test:
+
+WORLD:
+- All eight sub-districts exist.
+- All areas are enclosed underground.
+- No unintended outdoor sky exists.
+- Buildings have believable architecture.
+- Water and vegetation are correctly placed.
+- District connections work.
+
+PARKOUR:
+- Routes have valid collision.
+- Climbing surfaces are reachable.
+- Wall-running surfaces work.
+- Ledges can be grabbed.
+- Moving platforms work.
+- Safe landing surfaces exist.
+- No intended route is accidentally bypassable.
+- Failure and recovery work.
+
+HAZARDS:
+- Hazards move physically.
+- Collision and damage work.
+- Fast hazards use reliable collision detection.
+- Timing windows are possible.
+- Hazards are not merely decorative.
+
+PUZZLE PREPARATION:
+- Puzzle chambers are reserved.
+- Optional exploration routes exist.
+- Hidden routes and clue locations exist.
+- No actual puzzle mechanics have been implemented.
+
+ENEMIES:
+- Enemy prototypes navigate correctly.
+- Detection and attacks work.
+- Damage and health work.
+- Enemies can be defeated.
+- Enemy placement is distributed intentionally.
+
+CO-OP:
+- Three human players can traverse the district.
+- Players do not get permanently blocked.
+- Hazards and enemies behave consistently.
+- Checkpoints and recovery work.
+
+PERFORMANCE:
+- Test the actual browser build.
+- Check for console errors.
+- Check for rendering problems.
+- Check mobile performance.
+- Fix critical failures.
+
+Do not invent test results.
+
+Clearly report what has been implemented, what has
+actually been tested and what remains unfinished.
+
+==================================================
+FINAL CREATIVE DIRECTION
+==================================================
+
+The finished Cursed Swamp should feel like:
+
+A colossal underground civilisation that was once alive,
+now drowned, abandoned and consumed by ancient vegetation.
+
+It should combine:
+
+- Dark fantasy atmosphere.
+- Enormous enclosed architecture.
+- Beautiful but disturbing underground scenery.
+- Dense interconnected streets and buildings.
+- Difficult Prince of Persia-inspired parkour.
+- Fast, deadly, functional moving hazards.
+- Dangerous enemy encounters.
+- Future puzzle chambers and exploration routes.
+- Hidden passages and optional discoveries.
+- Three-player cooperative gameplay.
+
+The player should constantly discover new architectural
+spaces, routes, heights, dangers and secrets.
+
+Avoid generic caves, empty terrain, repetitive platforms,
+decorative traps, disconnected rooms and meaningless
+corridors.
+
+The environment must feel deliberately designed by
+a level designer.
+
+MOST IMPORTANT:
+
+Build a complete playable world, not just a beautiful
+screenshot.
+
+Preserve the existing project and its working systems.
+
+Begin by inspecting the project, establishing the
+geographical layout and then constructing Cursed Swamp
+through the three integrated stages.

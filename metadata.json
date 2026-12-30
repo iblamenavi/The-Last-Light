@@ -1,0 +1,6 @@
+{
+  "name": "The Last Light",
+  "description": "A stylized 3D dark-fantasy third-person adventure prototype featuring Kael Veyron in a ruined medieval courtyard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
